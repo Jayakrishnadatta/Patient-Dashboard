@@ -1,0 +1,53 @@
+.vital-cards-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 21px;
+}
+
+.vital-card {
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.vital-icon-wrapper {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.vital-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.vital-title {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--text-main);
+}
+
+.vital-value {
+  font-size: 30px;
+  font-weight: 800;
+  margin-top: 4px;
+}
+
+.vital-status {
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  .vital-cards-container {
+    grid-template-columns: 1fr;
+  }
+}

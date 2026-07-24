@@ -1,0 +1,39 @@
+.lab-results-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.lab-results-card h2 {
+  font-size: 24px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.results-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.result-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 15px;
+  font-size: 13px;
+  transition: background-color 0.2s ease;
+  cursor: pointer;
+}
+
+.result-item:hover {
+  background-color: #F6F7F8;
+}
+
+.download-icon {
+  color: var(--text-main);
+}

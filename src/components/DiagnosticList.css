@@ -1,0 +1,39 @@
+.diagnostic-table-wrapper {
+  overflow-y: auto;
+  max-height: 250px;
+}
+
+.diagnostic-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.diagnostic-table thead th {
+  background-color: #F6F7F8;
+  padding: 15px 20px;
+  font-weight: 700;
+  font-size: 14px;
+  position: sticky;
+  top: 0;
+}
+
+.diagnostic-table thead th:first-child {
+  border-top-left-radius: 24px;
+  border-bottom-left-radius: 24px;
+}
+
+.diagnostic-table thead th:last-child {
+  border-top-right-radius: 24px;
+  border-bottom-right-radius: 24px;
+}
+
+.diagnostic-table tbody td {
+  padding: 20px;
+  font-size: 14px;
+  border-bottom: 1px solid #F6F7F8;
+}
+
+.diagnostic-table tbody tr:last-child td {
+  border-bottom: none;
+}
